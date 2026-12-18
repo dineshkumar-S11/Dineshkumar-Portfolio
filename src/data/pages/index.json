@@ -1,0 +1,38 @@
+{
+  "seo": {
+    "title": "Dinesh Kumar D | AI & Data Science Developer",
+    "description": "Personal portfolio of Dinesh Kumar D — an Artificial Intelligence and Data Science student building practical software, web experiences and AI projects.",
+    "heading": "Building ideas into intelligent experiences"
+  },
+  "heading": "Building ideas into intelligent experiences",
+  "sections": [
+    {
+      "id": "navbar",
+      "variant": "floating"
+    },
+    {
+      "id": "hero",
+      "variant": "nova"
+    },
+    {
+      "id": "novaTeam",
+      "variant": "default"
+    },
+    {
+      "id": "timelineAlternate",
+      "variant": "default"
+    },
+    {
+      "id": "novaServices",
+      "variant": "default"
+    },
+    {
+      "id": "portfolio",
+      "variant": "nova"
+    },
+    {
+      "id": "footer",
+      "variant": "nova"
+    }
+  ]
+}

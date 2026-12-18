@@ -1,0 +1,37 @@
+{
+  "menu": [
+    {
+      "label": "Home",
+      "href": "#hero"
+    },
+    {
+      "label": "About Me",
+      "href": "#about-me"
+    },
+    {
+      "label": "Education",
+      "href": "#education"
+    },
+    {
+      "label": "Technical Skills",
+      "href": "#technical-skills"
+    },
+    {
+      "label": "Projects",
+      "href": "#realizacje"
+    }
+  ],
+  "cta": {
+    "label": "Contact",
+    "href": "#contact",
+    "prefix": "",
+    "hoverLabel": "Let's connect"
+  },
+  "aria": {
+    "menuOpen": "Navigation menu",
+    "menuClose": "Close menu",
+    "menuExpand": "Expand subpages",
+    "navMain": "Main navigation",
+    "drawer": "Navigation menu"
+  }
+}

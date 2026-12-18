@@ -1,0 +1,13 @@
+{
+  "defaultTitle": "Dinesh Kumar D | AI & Data Science Developer",
+  "defaultDescription": "Personal portfolio of Dinesh Kumar D — an Artificial Intelligence and Data Science student building practical software, web experiences and AI projects.",
+  "defaultOgImage": "/og-image.png",
+  "index": true,
+  "follow": true,
+  "analytics": {
+    "googleAnalyticsId": "",
+    "googleTagManagerId": "",
+    "facebookPixelId": "",
+    "clarityId": ""
+  }
+}

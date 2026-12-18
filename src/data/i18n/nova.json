@@ -1,0 +1,590 @@
+{
+  "pl": {
+    "page": {
+      "title": "Dinesh Kumar D | AI & Data Science Developer",
+      "description": "Personal portfolio of Dinesh Kumar D — an Artificial Intelligence and Data Science student building practical software, web experiences and AI projects.",
+      "heading": "Building ideas into intelligent experiences"
+    },
+    "demoBanner": {
+      "label": "Ten template został zaprojektowany i wdrożony przez WebScale.",
+      "downloadLabel": "Pobierz template",
+      "downloadHref": "https://github.com/Wiktorkulas51/template-t001-nova",
+      "customizeLabel": "Zamów customizację",
+      "customizeHref": "https://webscale.pl/?utm_source=nova-demo&utm_medium=banner&utm_campaign=t001-nova-custom"
+    },
+    "navigation": {
+      "menu": [
+        {
+          "label": "Home",
+          "href": "#hero"
+        },
+        {
+          "label": "About Me",
+          "href": "#about-me"
+        },
+        {
+          "label": "Education",
+          "href": "#education"
+        },
+        {
+          "label": "Technical Skills",
+          "href": "#technical-skills"
+        },
+        {
+          "label": "Projects",
+          "href": "#realizacje"
+        }
+      ],
+      "cta": {
+        "label": "Contact",
+        "hoverLabel": "Let's connect",
+        "href": "#contact"
+      },
+      "aria": {
+        "menuOpen": "Open navigation menu",
+        "menuClose": "Close menu",
+        "menuExpand": "Expand submenu",
+        "navMain": "Main navigation",
+        "drawer": "Navigation menu"
+      },
+      "languageLabel": "Choose language"
+    },
+    "sections": {
+      "nova-hero-wireframe": {
+        "eyebrow": "AI & DATA SCIENCE / WEB DEVELOPMENT",
+        "heading": "Building ideas into",
+        "headingAccent": "intelligent experiences.",
+        "description": "I am Dinesh Kumar D, an Artificial Intelligence and Data Science student who enjoys building practical digital products with code, curiosity and a focus on useful technology.",
+        "primaryCTA": {
+          "label": "Explore my projects",
+          "href": "#realizacje"
+        },
+        "secondaryCTA": {
+          "label": "About me",
+          "href": "#about-me"
+        },
+        "trustedBy": "CURRENTLY EXPLORING",
+        "trustItems": [
+          "PYTHON",
+          "JAVA",
+          "WEB",
+          "AI / ML"
+        ],
+        "image": "/assets/images/dinesh-profile.webp",
+        "imageAlt": "Dinesh Kumar D wearing a red jacket outdoors",
+        "stats": [
+          {
+            "value": "AI & DS",
+            "label": "Academic focus"
+          },
+          {
+            "value": "Python",
+            "label": "Programming"
+          },
+          {
+            "value": "Web",
+            "label": "Development"
+          },
+          {
+            "value": "AI",
+            "label": "Projects in progress"
+          }
+        ]
+      },
+      "nova-projects": {
+        "title": "Selected Projects",
+        "description": "A collection of practical projects across AI, learning technology and useful software.",
+        "linkLabel": "Explore project work",
+        "linkHref": "#realizacje",
+        "items": [
+          {
+            "category": "INTERACTIVE LEARNING PLATFORM",
+            "title": "VARKLearn — Interactive Learning Platform",
+            "image": "/assets/images/dinesh-project-varklearn.webp",
+            "alt": "VARKLearn research-led learning platform homepage"
+          },
+          {
+            "category": "AI DESKTOP COMPANION",
+            "title": "MJ — AI Desktop Companion",
+            "image": "/assets/images/dinesh-project-mj.webp",
+            "alt": "MJ AI desktop companion character and desktop workspace"
+          },
+          {
+            "category": "PERSONAL FINANCE APPLICATION",
+            "title": "Smart Expense Tracker",
+            "image": "/assets/images/dinesh-project-expense-tracker.webp",
+            "alt": "Smart Expense Tracker dashboard with income, expenses and analytics"
+          },
+          {
+            "category": "AUTONOMOUS AI RESEARCH",
+            "title": "AI Emotions Lab",
+            "image": "/assets/images/dinesh-project-ai-emotions-lab.webp",
+            "alt": "AI Emotions Lab virtual family simulation concept"
+          }
+        ]
+      },
+      "nova-services": {
+        "title": "Technical Skills",
+        "description": "Technologies and tools I use while learning, experimenting and building practical projects.",
+        "linkLabel": "Explore my projects",
+        "linkHref": "#realizacje",
+        "items": [
+          {
+            "number": "01.",
+            "icon": "code",
+            "title": "Programming",
+            "description": "Python and Java for problem-solving, application logic and learning core programming concepts."
+          },
+          {
+            "number": "02.",
+            "icon": "browser",
+            "title": "Web Development",
+            "description": "HTML, CSS and JavaScript for responsive interfaces, with Python and Flask for backend experiments."
+          },
+          {
+            "number": "03.",
+            "icon": "brain",
+            "title": "AI & Data Science",
+            "description": "Exploring machine learning, data analysis, model workflows and practical AI-powered applications."
+          },
+          {
+            "number": "04.",
+            "icon": "database",
+            "title": "Data & Databases",
+            "description": "Working with Pandas, MySQL and structured data as part of analytics and application projects."
+          }
+        ]
+      },
+      "nova-team": {
+        "title": "About Me",
+        "description": "I am an Artificial Intelligence and Data Science student interested in building technology that is both useful and thoughtfully designed. I enjoy taking ideas from a rough concept to a working prototype, learning through implementation and improving each project step by step.",
+        "image": "/assets/images/dinesh-profile.webp",
+        "imageAlt": "Portrait of Dinesh Kumar D",
+        "checks": [
+          "Artificial Intelligence and Data Science student",
+          "Interested in AI, software and product development",
+          "Focused on learning by building real projects"
+        ],
+        "teamCount": "AI & DS",
+        "teamLabel": "student and developer",
+        "teamAriaLabel": "Dinesh Kumar D",
+        "teamAvatars": [],
+        "buttonLabel": "See my projects",
+        "buttonHref": "#realizacje"
+      },
+      "faq3": {
+        "title": "What I am exploring",
+        "description": "The ideas and directions shaping my current learning journey.",
+        "tagline": "CURRENT FOCUS",
+        "items": [
+          {
+            "q": "AI Desktop Companion — MJ",
+            "a": "Developing a Windows desktop companion with a consistent personality, voice interaction, memory and helpful desktop behaviour."
+          },
+          {
+            "q": "AI Emotions Lab",
+            "a": "A research and development project exploring how memory, learning, persistent internal states and relationship history can create increasingly complex emotional-like behaviour in an autonomous agent."
+          },
+          {
+            "q": "What kind of projects do I enjoy?",
+            "a": "I enjoy projects that combine software development with practical problem-solving, especially AI-powered tools, interactive learning experiences and useful web applications."
+          },
+          {
+            "q": "What am I learning next?",
+            "a": "I am continuing to strengthen my foundations in programming, web development, cloud technologies, machine learning and software engineering."
+          }
+        ]
+      },
+      "testimonial-v2": {
+        "title": "Reviews that say more",
+        "description": "See how working with us translated into a stronger image and better results for our clients.",
+        "tagline": "Client reviews",
+        "avatarAltPrefix": "Photo of",
+        "items": [
+          {
+            "quote": "The new website finally gave our communication a clear structure and started bringing better enquiries from the first week.",
+            "author": "Anna Kowalska",
+            "initials": "AK",
+            "role": "Founder of a premium brand",
+            "avatar": "https://i.pravatar.cc/150?u=anna-kowalska"
+          },
+          {
+            "quote": "The process was focused, efficient and very well guided. We received a website that genuinely fits our brand.",
+            "author": "Michal Nowak",
+            "initials": "MN",
+            "role": "Operations director",
+            "avatar": "https://i.pravatar.cc/150?u=michal-nowak"
+          },
+          {
+            "quote": "We can finally present our work in a way that reflects its quality. Clients noticed the difference straight away.",
+            "author": "Karolina Wojcik",
+            "initials": "KW",
+            "role": "Studio owner",
+            "avatar": "https://i.pravatar.cc/150?u=karolina-wojcik"
+          }
+        ]
+      },
+      "timeline-alternate": {
+        "eyebrow": "EDUCATION",
+        "heading": "My Education",
+        "description": "My academic qualifications and educational background.",
+        "items": [
+          {
+            "num": "01",
+            "title": "B.Tech in Artificial Intelligence & Data Science",
+            "description": "V.S.B. College of Engineering Technical Campus",
+            "meta": "2024 – 2028 (Expected)  ·  CGPA: 8.12  ·  Anna University"
+          },
+          {
+            "num": "02",
+            "title": "Higher Secondary Certificate (HSC)",
+            "description": "Palanigownder Higher Secondary School",
+            "meta": "2024  ·  Score: 77.66%  ·  State Board"
+          },
+          {
+            "num": "03",
+            "title": "Secondary School Leaving Certificate (SSLC)",
+            "description": "Government Higher Secondary School, Singanallur",
+            "meta": "2022  ·  Score: 79.86%  ·  State Board"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "eyebrow": "GET IN TOUCH",
+      "heading": "Let's build something meaningful.",
+      "description": "Have an opportunity, idea or project to discuss? I would be happy to connect and learn together.",
+      "primaryLabel": "View projects",
+      "primaryHref": "#realizacje",
+      "secondaryLabel": "Back to top",
+      "secondaryHref": "#hero",
+      "legalLinks": [],
+      "footerLinks": [
+        {
+          "label": "Home",
+          "href": "#hero"
+        },
+        {
+          "label": "About Me",
+          "href": "#about-me"
+        },
+        {
+          "label": "Education",
+          "href": "#education"
+        },
+        {
+          "label": "Technical Skills",
+          "href": "#technical-skills"
+        },
+        {
+          "label": "Projects",
+          "href": "#realizacje"
+        },
+        {
+          "label": "Contact",
+          "href": "#contact"
+        }
+      ],
+      "ariaLegal": "",
+      "ariaNavigation": "Footer navigation",
+      "copyright": "© 2026 Dinesh Kumar D. All rights reserved.",
+      "attributionPrefix": "Built with ",
+      "attributionLinkLabel": "Astro",
+      "attributionLinkHref": "https://astro.build/"
+    }
+  },
+  "en": {
+    "page": {
+      "title": "Dinesh Kumar D | AI & Data Science Developer",
+      "description": "Personal portfolio of Dinesh Kumar D — an Artificial Intelligence and Data Science student building practical software, web experiences and AI projects.",
+      "heading": "Building ideas into intelligent experiences"
+    },
+    "demoBanner": {
+      "label": "This template was designed and built by WebScale.",
+      "downloadLabel": "Download template",
+      "downloadHref": "https://github.com/themewagon/nova-astro",
+      "customizeLabel": "Request customization",
+      "customizeHref": "https://webscale.pl/?utm_source=nova-demo&utm_medium=banner&utm_campaign=t001-nova-custom"
+    },
+    "navigation": {
+      "menu": [
+        {
+          "label": "Home",
+          "href": "#hero"
+        },
+        {
+          "label": "About Me",
+          "href": "#about-me"
+        },
+        {
+          "label": "Education",
+          "href": "#education"
+        },
+        {
+          "label": "Technical Skills",
+          "href": "#technical-skills"
+        },
+        {
+          "label": "Projects",
+          "href": "#realizacje"
+        }
+      ],
+      "cta": {
+        "label": "Contact",
+        "hoverLabel": "Let's connect",
+        "href": "#contact"
+      },
+      "aria": {
+        "menuOpen": "Open navigation menu",
+        "menuClose": "Close menu",
+        "menuExpand": "Expand submenu",
+        "navMain": "Main navigation",
+        "drawer": "Navigation menu"
+      },
+      "languageLabel": "Choose language"
+    },
+    "sections": {
+      "nova-hero-wireframe": {
+        "eyebrow": "AI & DATA SCIENCE / WEB DEVELOPMENT",
+        "heading": "Building ideas into",
+        "headingAccent": "intelligent experiences.",
+        "description": "I am Dinesh Kumar D, an Artificial Intelligence and Data Science student who enjoys building practical digital products with code, curiosity and a focus on useful technology.",
+        "primaryCTA": {
+          "label": "Explore my projects",
+          "href": "#realizacje"
+        },
+        "secondaryCTA": {
+          "label": "About me",
+          "href": "#about-me"
+        },
+        "trustedBy": "CURRENTLY EXPLORING",
+        "trustItems": [
+          "PYTHON",
+          "JAVA",
+          "WEB",
+          "AI / ML"
+        ],
+        "image": "/assets/images/dinesh-profile.webp",
+        "imageAlt": "Dinesh Kumar D wearing a red jacket outdoors",
+        "stats": [
+          {
+            "value": "AI & DS",
+            "label": "Academic focus"
+          },
+          {
+            "value": "Python",
+            "label": "Programming"
+          },
+          {
+            "value": "Web",
+            "label": "Development"
+          },
+          {
+            "value": "AI",
+            "label": "Projects in progress"
+          }
+        ]
+      },
+      "nova-projects": {
+        "title": "Selected Projects",
+        "description": "A collection of practical projects across AI, learning technology and useful software.",
+        "linkLabel": "Explore project work",
+        "linkHref": "#realizacje",
+        "items": [
+          {
+            "category": "INTERACTIVE LEARNING PLATFORM",
+            "title": "VARKLearn — Interactive Learning Platform",
+            "image": "/assets/images/dinesh-project-varklearn.webp",
+            "alt": "VARKLearn research-led learning platform homepage"
+          },
+          {
+            "category": "AI DESKTOP COMPANION",
+            "title": "MJ — AI Desktop Companion",
+            "image": "/assets/images/dinesh-project-mj.webp",
+            "alt": "MJ AI desktop companion character and desktop workspace"
+          },
+          {
+            "category": "PERSONAL FINANCE APPLICATION",
+            "title": "Smart Expense Tracker",
+            "image": "/assets/images/dinesh-project-expense-tracker.webp",
+            "alt": "Smart Expense Tracker dashboard with income, expenses and analytics"
+          },
+          {
+            "category": "AUTONOMOUS AI RESEARCH",
+            "title": "AI Emotions Lab",
+            "image": "/assets/images/dinesh-project-ai-emotions-lab.webp",
+            "alt": "AI Emotions Lab virtual family simulation concept"
+          }
+        ]
+      },
+      "nova-services": {
+        "title": "Technical Skills",
+        "description": "Technologies and tools I use while learning, experimenting and building practical projects.",
+        "linkLabel": "Explore my projects",
+        "linkHref": "#realizacje",
+        "items": [
+          {
+            "number": "01.",
+            "icon": "code",
+            "title": "Programming",
+            "description": "Python and Java for problem-solving, application logic and learning core programming concepts."
+          },
+          {
+            "number": "02.",
+            "icon": "browser",
+            "title": "Web Development",
+            "description": "HTML, CSS and JavaScript for responsive interfaces, with Python and Flask for backend experiments."
+          },
+          {
+            "number": "03.",
+            "icon": "brain",
+            "title": "AI & Data Science",
+            "description": "Exploring machine learning, data analysis, model workflows and practical AI-powered applications."
+          },
+          {
+            "number": "04.",
+            "icon": "database",
+            "title": "Data & Databases",
+            "description": "Working with Pandas, MySQL and structured data as part of analytics and application projects."
+          }
+        ]
+      },
+      "nova-team": {
+        "title": "About Me",
+        "description": "I am an Artificial Intelligence and Data Science student interested in building technology that is both useful and thoughtfully designed. I enjoy taking ideas from a rough concept to a working prototype, learning through implementation and improving each project step by step.",
+        "image": "/assets/images/dinesh-profile.webp",
+        "imageAlt": "Portrait of Dinesh Kumar D",
+        "checks": [
+          "Artificial Intelligence and Data Science student",
+          "Interested in AI, software and product development",
+          "Focused on learning by building real projects"
+        ],
+        "teamCount": "AI & DS",
+        "teamLabel": "student and developer",
+        "teamAriaLabel": "Dinesh Kumar D",
+        "teamAvatars": [],
+        "buttonLabel": "See my projects",
+        "buttonHref": "#realizacje"
+      },
+      "faq3": {
+        "title": "What I am exploring",
+        "description": "The ideas and directions shaping my current learning journey.",
+        "tagline": "CURRENT FOCUS",
+        "items": [
+          {
+            "q": "AI Desktop Companion — MJ",
+            "a": "Developing a Windows desktop companion with a consistent personality, voice interaction, memory and helpful desktop behaviour."
+          },
+          {
+            "q": "AI Emotions Lab",
+            "a": "A research and development project exploring how memory, learning, persistent internal states and relationship history can create increasingly complex emotional-like behaviour in an autonomous agent."
+          },
+          {
+            "q": "What kind of projects do I enjoy?",
+            "a": "I enjoy projects that combine software development with practical problem-solving, especially AI-powered tools, interactive learning experiences and useful web applications."
+          },
+          {
+            "q": "What am I learning next?",
+            "a": "I am continuing to strengthen my foundations in programming, web development, cloud technologies, machine learning and software engineering."
+          }
+        ]
+      },
+      "testimonial-v2": {
+        "title": "Reviews that say more",
+        "description": "See how working with us translated into a stronger image and better results for our clients.",
+        "tagline": "Client reviews",
+        "avatarAltPrefix": "Photo of",
+        "items": [
+          {
+            "quote": "The new website finally gave our communication a clear structure and started bringing better enquiries from the first week.",
+            "author": "Anna Kowalska",
+            "initials": "AK",
+            "role": "Founder of a premium brand",
+            "avatar": "https://i.pravatar.cc/150?u=anna-kowalska"
+          },
+          {
+            "quote": "The process was focused, efficient and very well guided. We received a website that genuinely fits our brand.",
+            "author": "Michal Nowak",
+            "initials": "MN",
+            "role": "Operations director",
+            "avatar": "https://i.pravatar.cc/150?u=michal-nowak"
+          },
+          {
+            "quote": "We can finally present our work in a way that reflects its quality. Clients noticed the difference straight away.",
+            "author": "Karolina Wojcik",
+            "initials": "KW",
+            "role": "Studio owner",
+            "avatar": "https://i.pravatar.cc/150?u=karolina-wojcik"
+          }
+        ]
+      },
+      "timeline-alternate": {
+        "eyebrow": "EDUCATION",
+        "heading": "My Education",
+        "description": "My academic qualifications and educational background.",
+        "items": [
+          {
+            "num": "01",
+            "title": "B.Tech in Artificial Intelligence & Data Science",
+            "description": "V.S.B. College of Engineering Technical Campus",
+            "meta": "2024 – 2028 (Expected)  ·  CGPA: 8.12  ·  Anna University"
+          },
+          {
+            "num": "02",
+            "title": "Higher Secondary Certificate (HSC)",
+            "description": "Palanigownder Higher Secondary School",
+            "meta": "2024  ·  Score: 77.66%  ·  State Board"
+          },
+          {
+            "num": "03",
+            "title": "Secondary School Leaving Certificate (SSLC)",
+            "description": "Government Higher Secondary School, Singanallur",
+            "meta": "2022  ·  Score: 79.86%  ·  State Board"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "eyebrow": "GET IN TOUCH",
+      "heading": "Let's build something meaningful.",
+      "description": "Have an opportunity, idea or project to discuss? I would be happy to connect and learn together.",
+      "primaryLabel": "View projects",
+      "primaryHref": "#realizacje",
+      "secondaryLabel": "Back to top",
+      "secondaryHref": "#hero",
+      "legalLinks": [],
+      "footerLinks": [
+        {
+          "label": "Home",
+          "href": "#hero"
+        },
+        {
+          "label": "About Me",
+          "href": "#about-me"
+        },
+        {
+          "label": "Education",
+          "href": "#education"
+        },
+        {
+          "label": "Technical Skills",
+          "href": "#technical-skills"
+        },
+        {
+          "label": "Projects",
+          "href": "#realizacje"
+        },
+        {
+          "label": "Contact",
+          "href": "#contact"
+        }
+      ],
+      "ariaLegal": "",
+      "ariaNavigation": "Footer navigation",
+      "copyright": "© 2026 Dinesh Kumar D. All rights reserved.",
+      "attributionPrefix": "Built with ",
+      "attributionLinkLabel": "Astro",
+      "attributionLinkHref": "https://astro.build/"
+    }
+  }
+}
